@@ -1,1 +1,1 @@
-# weekly-portfolio-1-2027
+# weekly-portfolio-2027
